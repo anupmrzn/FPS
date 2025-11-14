@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity Projects\\FPS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54EDC83C-6E49-2833-A436-82692EE6F22B}|fps.AI.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\ai\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EDC83C-6E49-2833-A436-82692EE6F22B}|fps.AI.csproj|solutionrelative:assets\\fps\\scripts\\ai\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA6C1C4B-F48B-CDE6-5423-8DE910F3FF98}|fps.Game.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\game\\shared\\weaponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA6C1C4B-F48B-CDE6-5423-8DE910F3FF98}|fps.Game.csproj|solutionrelative:assets\\fps\\scripts\\game\\shared\\weaponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\gameplay\\managers\\playerweaponsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|solutionrelative:assets\\fps\\scripts\\gameplay\\managers\\playerweaponsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\gameplay\\playercharactercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|solutionrelative:assets\\fps\\scripts\\gameplay\\playercharactercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\gameplay\\managers\\playerinputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|solutionrelative:assets\\fps\\scripts\\gameplay\\managers\\playerinputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\gameplay\\weaponpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|solutionrelative:assets\\fps\\scripts\\gameplay\\weaponpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\gameplay\\healthpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|solutionrelative:assets\\fps\\scripts\\gameplay\\healthpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\gameplay\\ammopickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|solutionrelative:assets\\fps\\scripts\\gameplay\\ammopickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\gameplay\\pickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD179339-E4E2-2D49-AB05-46F57B0B5B00}|fps.Gameplay.csproj|solutionrelative:assets\\fps\\scripts\\gameplay\\pickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443CE66B-47A9-FC83-7B98-AC95309DD0E6}|fps.UI.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\ui\\menunavigation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443CE66B-47A9-FC83-7B98-AC95309DD0E6}|fps.UI.csproj|solutionrelative:assets\\fps\\scripts\\ui\\menunavigation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EDC83C-6E49-2833-A436-82692EE6F22B}|fps.AI.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\ai\\patrolpath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EDC83C-6E49-2833-A436-82692EE6F22B}|fps.AI.csproj|solutionrelative:assets\\fps\\scripts\\ai\\patrolpath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EDC83C-6E49-2833-A436-82692EE6F22B}|fps.AI.csproj|d:\\unity projects\\fps\\assets\\fps\\scripts\\ai\\detectionmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EDC83C-6E49-2833-A436-82692EE6F22B}|fps.AI.csproj|solutionrelative:assets\\fps\\scripts\\ai\\detectionmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerCharacterController.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\PlayerCharacterController.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\Gameplay\\PlayerCharacterController.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\PlayerCharacterController.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\Gameplay\\PlayerCharacterController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAIwHoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:48:57.281Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerWeaponsManager.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerWeaponsManager.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerWeaponsManager.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerWeaponsManager.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerWeaponsManager.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAQwE4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:06:19.154Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnemyController.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\AI\\EnemyController.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\AI\\EnemyController.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\AI\\EnemyController.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\AI\\EnemyController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAgwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:32:34.163Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeaponController.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Game\\Shared\\WeaponController.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\Game\\Shared\\WeaponController.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Game\\Shared\\WeaponController.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\Game\\Shared\\WeaponController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAjwBwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:49:42.361Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerInputHandler.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerInputHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerInputHandler.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerInputHandler.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerInputHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:49:16.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DetectionModule.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\AI\\DetectionModule.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\AI\\DetectionModule.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\AI\\DetectionModule.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\AI\\DetectionModule.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwC0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:44:37.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PatrolPath.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\AI\\PatrolPath.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\AI\\PatrolPath.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\AI\\PatrolPath.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\AI\\PatrolPath.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:36:43.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MenuNavigation.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\UI\\MenuNavigation.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\UI\\MenuNavigation.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\UI\\MenuNavigation.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\UI\\MenuNavigation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:26:56.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Pickup.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\Pickup.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\Gameplay\\Pickup.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\Pickup.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\Gameplay\\Pickup.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAEwCsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:00:47.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AmmoPickup.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\AmmoPickup.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\Gameplay\\AmmoPickup.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\AmmoPickup.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\Gameplay\\AmmoPickup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:01:41.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HealthPickup.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\HealthPickup.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\Gameplay\\HealthPickup.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\HealthPickup.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\Gameplay\\HealthPickup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:00:43.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeaponPickup.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\WeaponPickup.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\Gameplay\\WeaponPickup.cs",
+              "ToolTip": "D:\\Unity Projects\\FPS\\Assets\\FPS\\Scripts\\Gameplay\\WeaponPickup.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\Gameplay\\WeaponPickup.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:53:47.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
